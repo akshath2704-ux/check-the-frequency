@@ -1,5 +1,11 @@
 test_dict = {'Codingal': 3, 'is': 2, 'best': 2, 'for': 2, 'Coding': 1}
-print("Test Dictionary:", test_dict)
-value = input("Enter the key to check its frequency (value): ")
-frequency = test_dict.get(value, 0)
-print(f"The frequency of '{value}' is: {frequency}")
+target_value = int(input("Enter the value to check its frequency: "))
+frequency = 0
+keys = list(test_dict.keys())
+i = 0
+while i < len(keys):
+    key = keys[i]
+    if test_dict[key] == target_value:
+        frequency = frequency + 1
+    i = i + 1
+print("Frequency:", frequency)
